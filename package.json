@@ -1,5 +1,5 @@
 {
-  "name": "cleantempmail-workspace",
+  "name": "mailcabin",
   "version": "1.6.2",
   "description": "Self-hosted multi-domain mailbox on Cloudflare Workers (Email Routing + Email Sending / Resend)",
   "scripts": {

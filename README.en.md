@@ -6,7 +6,7 @@
 
 | Standard (needs R2) | No-card (D1 + KV) |
 |---|---|
-| [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/cleantempmail-workspace) | [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/cleantempmail-workspace/tree/lite) |
+| [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/mailcabin) | [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/mailcabin/tree/lite) |
 
 A self-hosted, multi-domain mailbox that runs entirely in your own Cloudflare account (a separate product from the public CleanTempMail disposable-mail service).
 
@@ -40,7 +40,7 @@ Everything is created in your own Cloudflare account. Use **one-click deploy** (
 
 | Standard (needs R2) | No-card (D1 + KV) |
 |---|---|
-| [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/cleantempmail-workspace) | [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/cleantempmail-workspace/tree/lite) |
+| [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/mailcabin) | [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cleantempmail/mailcabin/tree/lite) |
 
 1. Use **Standard** if R2 is enabled on your account, otherwise **No-card**. Sign in to Cloudflare and connect your GitHub (or GitLab) account when asked
 2. Set the repository name, Worker name and database / storage names (the defaults are fine), then deploy. Cloudflare copies the code into your GitHub, creates the databases and storage (Standard: D1 + R2; No-card: two D1 databases + KV), deploys, and runs the migrations
@@ -58,8 +58,8 @@ Requires [Node.js](https://nodejs.org/) 20+ and git.
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/cleantempmail/cleantempmail-workspace.git
-cd cleantempmail-workspace
+git clone https://github.com/cleantempmail/mailcabin.git
+cd mailcabin
 npm install
 ```
 

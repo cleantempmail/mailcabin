@@ -14,7 +14,7 @@ permissions:
 jobs:
   update:
     # 只在你自己的仓库里运行；定时运行需要 AUTO_UPDATE = true
-    if: github.repository != 'cleantempmail/cleantempmail-workspace' && (github.event_name == 'workflow_dispatch' || vars.AUTO_UPDATE == 'true')
+    if: github.repository != 'cleantempmail/mailcabin' && (github.event_name == 'workflow_dispatch' || vars.AUTO_UPDATE == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +24,6 @@ jobs:
       - name: Update to the latest version
         run: |
           # 总是用最新的更新脚本（旧仓库里可能还没有这个文件）
-          curl -fsSL https://raw.githubusercontent.com/cleantempmail/cleantempmail-workspace/main/scripts/update-from-upstream.mjs -o "$RUNNER_TEMP/update.mjs"
+          curl -fsSL https://raw.githubusercontent.com/cleantempmail/mailcabin/main/scripts/update-from-upstream.mjs -o "$RUNNER_TEMP/update.mjs"
           node "$RUNNER_TEMP/update.mjs"
           git push
