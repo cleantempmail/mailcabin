@@ -9,7 +9,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
-const UPSTREAM = process.env.UPSTREAM_REPO || "https://github.com/cleantempmail/cleantempmail-workspace.git";
+const UPSTREAM = process.env.UPSTREAM_REPO || "https://github.com/cleantempmail/mailcabin.git";
 const dryRun = process.argv.includes("--dry-run");
 const git = (...args) => execFileSync("git", args, { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }).trim();
 

@@ -10,7 +10,7 @@ on:
 jobs:
   test:
     # 只在本仓库运行（一键部署会把这个文件复制到你自己的仓库，那里不需要跑测试）
-    if: github.repository == 'cleantempmail/cleantempmail-workspace'
+    if: github.repository == 'cleantempmail/mailcabin'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false

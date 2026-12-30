@@ -8,7 +8,7 @@ import { emit, isAdmin, store } from "./store.js";
 import { confirmDialog, menu, modal, toast, toastError } from "./ui.js";
 import { $, avatarColor, esc, fmtRelative, h, lang } from "./util.js";
 
-export const REPO_URL = "https://github.com/cleantempmail/cleantempmail-workspace";
+export const REPO_URL = "https://github.com/cleantempmail/mailcabin";
 
 const BRAND = `<span class="brand"><img src="/brand/logo.svg?v=4" alt="" class="brand-logo" /><span class="brand-text"><b>Mailcabin</b></span></span>`;
 export { BRAND };
